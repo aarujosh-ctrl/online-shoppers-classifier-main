@@ -1,0 +1,299 @@
+{
+  "dataset": "UCI Online Shoppers Purchasing Intention",
+  "dataset_url": "https://archive.ics.uci.edu/ml/machine-learning-databases/00468/online_shoppers_intention.csv",
+  "target": "Revenue",
+  "classes": [
+    "False",
+    "True"
+  ],
+  "numeric_features": [
+    "Administrative",
+    "Administrative_Duration",
+    "Informational",
+    "Informational_Duration",
+    "ProductRelated",
+    "ProductRelated_Duration",
+    "BounceRates",
+    "ExitRates",
+    "PageValues",
+    "SpecialDay",
+    "OperatingSystems",
+    "Browser",
+    "Region",
+    "TrafficType"
+  ],
+  "categorical_features": [
+    "Month",
+    "VisitorType",
+    "Weekend"
+  ],
+  "feature_order": [
+    "Administrative",
+    "Administrative_Duration",
+    "Informational",
+    "Informational_Duration",
+    "ProductRelated",
+    "ProductRelated_Duration",
+    "BounceRates",
+    "ExitRates",
+    "PageValues",
+    "SpecialDay",
+    "OperatingSystems",
+    "Browser",
+    "Region",
+    "TrafficType",
+    "Month",
+    "VisitorType",
+    "Weekend"
+  ],
+  "test_size": 0.2,
+  "random_state": 42,
+  "n_train": 9864,
+  "n_test": 2466,
+  "thresholds": {
+    "Logistic Regression": 0.6099999999999999,
+    "Decision Tree": 0.6599999999999999,
+    "kNN": 0.32999999999999996,
+    "Naive Bayes": 0.6799999999999999,
+    "Random Forest (Ensemble)": 0.44999999999999996
+  },
+  "metrics": {
+    "Logistic Regression": {
+      "Accuracy": 0.8779,
+      "AUC": 0.8962,
+      "Precision": 0.599,
+      "Recall": 0.6414,
+      "F1": 0.6195,
+      "MCC": 0.5473
+    },
+    "Decision Tree": {
+      "Accuracy": 0.8658,
+      "AUC": 0.8863,
+      "Precision": 0.5484,
+      "Recall": 0.7565,
+      "F1": 0.6359,
+      "MCC": 0.567
+    },
+    "kNN": {
+      "Accuracy": 0.8625,
+      "AUC": 0.8118,
+      "Precision": 0.5616,
+      "Recall": 0.5131,
+      "F1": 0.5363,
+      "MCC": 0.4564
+    },
+    "Naive Bayes": {
+      "Accuracy": 0.7113,
+      "AUC": 0.7932,
+      "Precision": 0.3171,
+      "Recall": 0.7487,
+      "F1": 0.4455,
+      "MCC": 0.3404
+    },
+    "Random Forest (Ensemble)": {
+      "Accuracy": 0.8889,
+      "AUC": 0.9255,
+      "Precision": 0.6274,
+      "Recall": 0.6963,
+      "F1": 0.66,
+      "MCC": 0.595
+    }
+  },
+  "reports": {
+    "Logistic Regression": {
+      "confusion_matrix": [
+        [
+          1920,
+          164
+        ],
+        [
+          137,
+          245
+        ]
+      ],
+      "classification_report": {
+        "False": {
+          "precision": 0.9333981526494896,
+          "recall": 0.9213051823416507,
+          "f1-score": 0.9273122434194639,
+          "support": 2084.0
+        },
+        "True": {
+          "precision": 0.5990220048899756,
+          "recall": 0.6413612565445026,
+          "f1-score": 0.6194690265486725,
+          "support": 382.0
+        },
+        "accuracy": 0.8779399837793999,
+        "macro avg": {
+          "precision": 0.7662100787697326,
+          "recall": 0.7813332194430767,
+          "f1-score": 0.7733906349840682,
+          "support": 2466.0
+        },
+        "weighted avg": {
+          "precision": 0.8816010364920953,
+          "recall": 0.8779399837793999,
+          "f1-score": 0.8796252568644589,
+          "support": 2466.0
+        }
+      }
+    },
+    "Decision Tree": {
+      "confusion_matrix": [
+        [
+          1846,
+          238
+        ],
+        [
+          93,
+          289
+        ]
+      ],
+      "classification_report": {
+        "False": {
+          "precision": 0.9520371325425477,
+          "recall": 0.8857965451055663,
+          "f1-score": 0.9177230922197365,
+          "support": 2084.0
+        },
+        "True": {
+          "precision": 0.5483870967741935,
+          "recall": 0.756544502617801,
+          "f1-score": 0.6358635863586358,
+          "support": 382.0
+        },
+        "accuracy": 0.8657745336577454,
+        "macro avg": {
+          "precision": 0.7502121146583707,
+          "recall": 0.8211705238616837,
+          "f1-score": 0.7767933392891861,
+          "support": 2466.0
+        },
+        "weighted avg": {
+          "precision": 0.8895090248120079,
+          "recall": 0.8657745336577454,
+          "f1-score": 0.8740611574107582,
+          "support": 2466.0
+        }
+      }
+    },
+    "kNN": {
+      "confusion_matrix": [
+        [
+          1931,
+          153
+        ],
+        [
+          186,
+          196
+        ]
+      ],
+      "classification_report": {
+        "False": {
+          "precision": 0.9121398205007085,
+          "recall": 0.9265834932821497,
+          "f1-score": 0.9193049273982385,
+          "support": 2084.0
+        },
+        "True": {
+          "precision": 0.5616045845272206,
+          "recall": 0.5130890052356021,
+          "f1-score": 0.5362517099863201,
+          "support": 382.0
+        },
+        "accuracy": 0.8625304136253041,
+        "macro avg": {
+          "precision": 0.7368722025139646,
+          "recall": 0.7198362492588759,
+          "f1-score": 0.7277783186922793,
+          "support": 2466.0
+        },
+        "weighted avg": {
+          "precision": 0.8578395528032744,
+          "recall": 0.8625304136253041,
+          "f1-score": 0.8599674054796039,
+          "support": 2466.0
+        }
+      }
+    },
+    "Naive Bayes": {
+      "confusion_matrix": [
+        [
+          1468,
+          616
+        ],
+        [
+          96,
+          286
+        ]
+      ],
+      "classification_report": {
+        "False": {
+          "precision": 0.9386189258312021,
+          "recall": 0.7044145873320538,
+          "f1-score": 0.8048245614035088,
+          "support": 2084.0
+        },
+        "True": {
+          "precision": 0.3170731707317073,
+          "recall": 0.7486910994764397,
+          "f1-score": 0.4454828660436137,
+          "support": 382.0
+        },
+        "accuracy": 0.7112733171127331,
+        "macro avg": {
+          "precision": 0.6278460482814547,
+          "recall": 0.7265528434042468,
+          "f1-score": 0.6251537137235612,
+          "support": 2466.0
+        },
+        "weighted avg": {
+          "precision": 0.8423373044005423,
+          "recall": 0.7112733171127331,
+          "f1-score": 0.7491601138660068,
+          "support": 2466.0
+        }
+      }
+    },
+    "Random Forest (Ensemble)": {
+      "confusion_matrix": [
+        [
+          1926,
+          158
+        ],
+        [
+          116,
+          266
+        ]
+      ],
+      "classification_report": {
+        "False": {
+          "precision": 0.9431929480901078,
+          "recall": 0.9241842610364683,
+          "f1-score": 0.9335918565196316,
+          "support": 2084.0
+        },
+        "True": {
+          "precision": 0.6273584905660378,
+          "recall": 0.6963350785340314,
+          "f1-score": 0.6600496277915633,
+          "support": 382.0
+        },
+        "accuracy": 0.8888888888888888,
+        "macro avg": {
+          "precision": 0.7852757193280728,
+          "recall": 0.8102596697852499,
+          "f1-score": 0.7968207421555975,
+          "support": 2466.0
+        },
+        "weighted avg": {
+          "precision": 0.8942680645644813,
+          "recall": 0.8888888888888888,
+          "f1-score": 0.8912183239267193,
+          "support": 2466.0
+        }
+      }
+    }
+  }
+}
