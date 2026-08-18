@@ -26,11 +26,11 @@ Numeric columns are scaled; `Month`, `VisitorType` and `Weekend` are one-hot enc
 
 ## c. GitHub Repository Link
 
-https://github.com/ganeshkumar-chandrasekaran/online-shoppers-classifier
+https://github.com/aarujosh-ctrl/online-shoppers-classifier-main
 
 ## Live Streamlit app
 
-https://ganeshkumar-chandrasekaran-online-shoppers-classifier.streamlit.app
+https://online-shoppers-classifier-main-vaarthi.streamlit.app/
 
 ### What goes on GitHub
 
@@ -116,7 +116,7 @@ App behaviour:
 
 ### Streamlit Community Cloud
 
-Live app: https://ganeshkumar-chandrasekaran-online-shoppers-classifier.streamlit.app
+Live app: https://online-shoppers-classifier-main-vaarthi.streamlit.app/
 
 Deployed from this repository (`main` / `app.py`) on https://streamlit.io/cloud.
 
